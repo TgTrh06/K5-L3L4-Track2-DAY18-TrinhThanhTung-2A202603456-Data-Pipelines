@@ -7,7 +7,7 @@
 - **Email:** 26ai.tungtt2@vinuni.edu.vn
 - **Lớp:** K5 - L3/L4 - Track2
 - **Repo bài nộp:** https://github.com/TgTrh06/K5-L3L4-Track2-DAY18-TrinhThanhTung-2A202603456-Data-Pipelines
-- **Commit được nộp:** *(cập nhật mã commit sau khi commit và push)*
+- **Commit được nộp:** `316138c` (code và log kiểm thử)
 - **Python, hệ điều hành và phiên bản dependency thực tế:** Python 3.12.6, Windows, `pytest` 8.4.2
 
 ---
